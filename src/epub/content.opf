@@ -161,7 +161,8 @@
 		<link href="https://id.loc.gov/authorities/names/no97048963.html" refines="#artist-17" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist-17" scheme="marc:relators">ill</meta>
 		<dc:contributor id="transcriber-1">Colin Choat</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Choat, Colin</meta>
+		<meta property="file-as" refines="#transcriber-1">Choat, Colinin</meta>
+		<meta property="schema:alternateName" refines="#transcriber-1">Col Choat</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">Vince Rice</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Rice, Vince</meta>
